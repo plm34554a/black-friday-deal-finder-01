@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Scout — Black Friday 2026 deal finder</title>
+<meta name="description" content="25 real Black Friday and Cyber Monday deals, each price checked on Nov 27, 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand">Deal Scout</p>
+    <h1>Black Friday 2026, checked by hand</h1>
+    <p class="lede">Every deal below was found and price-checked on the morning of Nov 27, 2026. Each card shows the sale price, the usual price, the discount, when it was checked, where the price was read — and an honest verdict on whether it is really a deal.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-label" for="search">Search deals</label>
+    <input id="search" type="search" placeholder="Try &ldquo;headphones&rdquo;, &ldquo;TV&rdquo; or &ldquo;MacBook&rdquo;" autocomplete="off">
+    <div class="cat-row" id="categories" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Minimum discount
+        <select id="min-discount">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="new-low">New lows first</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+  <section class="grid" id="deals" aria-live="polite"></section>
+</main>
+<footer class="wrap foot">
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on Nov 27, 2026 (07:20 UTC) on the store&rsquo;s own product page, or in a deals roundup that names the store — the source is printed on every card. The discount is always computed from the two prices shown. &ldquo;New low&rdquo; means the lowest price reported for that product this season; &ldquo;Strong price&rdquo; means a deep cut worth acting on; &ldquo;Modest cut&rdquo; means a real discount that is not a bargain by itself.</p>
+  <p>Black Friday prices move fast and stock runs out. Always check the price at checkout before you buy. Deal Scout is an independent roundup and is not affiliated with Amazon, Best Buy, Walmart or Target. Sale ends Cyber Monday, Nov 30, 2026.</p>
+</footer>
+</body>
+</html>
